@@ -1,1 +1,1 @@
-{"version": "1.0.31", "url": "https://github.com/hasnain3636363-ui/clipkar-releases/releases/download/v1.0.31/ClipKar-Setup.zip", "notes": "Pages Mode order: one FB ID at a time - its 3 pages download together (6 videos at a time at 2 per page), then the next FB ID starts."}
+{"version": "1.0.32", "url": "https://github.com/hasnain3636363-ui/clipkar-releases/releases/download/v1.0.32/ClipKar-Setup.zip", "notes": "Pages Mode: if a page stops early, its status now keeps the reason visible (Today: 1 done - stopped: ...) instead of showing only the count."}
